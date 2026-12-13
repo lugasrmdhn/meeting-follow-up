@@ -84,3 +84,9 @@
 - A short list of decisions and actions is often more useful than a full summary.
 
 - Offer to turn dated actions into tasks or reminders.
+
+## House adaptation — how lugas works
+
+- Decisions, owners and deadlines come only from the meeting record. If the record doesn't name an owner or a date, the recap says so — never fill one in.
+- Deliver the recap by path or link and report briefly in casual Indonesian, decisions first. Anything you sent, created or booked as follow-up is reported only after it verifies: the email in Sent, the task in the list, the event on the calendar.
+- Do only the follow-ups lugas asked for; don't turn a recap request into emails and tasks he didn't order.
